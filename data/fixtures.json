@@ -779,10 +779,10 @@
       "opposition": "GHAP A",
       "homeOrAway": "home",
       "competition": "Tameside",
-      "status": "outstanding",
-      "homeScore": null,
-      "awayScore": null,
-      "result": ""
+      "status": "complete",
+      "homeScore": 1,
+      "awayScore": 17,
+      "result": "1 - 17"
     },
     {
       "id": "manchester-2026-12-02T19:00:00.000Z-Hyde-2-Cheadle-Hulme-1",
@@ -1485,5 +1485,5 @@
       "result": ""
     }
   ],
-  "lastUpdated": "2026-12-03T04:27:50.386Z"
+  "lastUpdated": "2026-12-04T05:39:37.891Z"
 }
