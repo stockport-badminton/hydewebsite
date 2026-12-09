@@ -400,6 +400,16 @@
         {
           "isHyde": false,
           "values": [
+            "Alderley Park TS",
+            "7",
+            "88",
+            "38",
+            "12.6"
+          ]
+        },
+        {
+          "isHyde": false,
+          "values": [
             "Mellor A",
             "8",
             "80",
@@ -425,16 +435,6 @@
             "73",
             "17",
             "14.6"
-          ]
-        },
-        {
-          "isHyde": false,
-          "values": [
-            "Alderley Park TS",
-            "6",
-            "72",
-            "36",
-            "12"
           ]
         },
         {
@@ -481,14 +481,14 @@
           "isHyde": false,
           "values": [
             "Mellor B",
-            "7",
-            "19",
-            "107",
-            "2.7"
+            "8",
+            "21",
+            "123",
+            "2.6"
           ]
         }
       ]
     }
   ],
-  "lastUpdated": "2026-12-08T16:05:44.228Z"
+  "lastUpdated": "2026-12-09T18:35:03.780Z"
 }
