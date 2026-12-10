@@ -401,10 +401,10 @@
           "isHyde": false,
           "values": [
             "Alderley Park TS",
-            "7",
-            "88",
-            "38",
-            "12.6"
+            "8",
+            "97",
+            "47",
+            "12.1"
           ]
         },
         {
@@ -440,21 +440,21 @@
         {
           "isHyde": false,
           "values": [
-            "Aerospace B",
+            "College Green B",
             "6",
-            "66",
-            "42",
-            "11"
+            "70",
+            "38",
+            "11.7"
           ]
         },
         {
           "isHyde": false,
           "values": [
-            "College Green B",
-            "5",
-            "61",
-            "29",
-            "12.2"
+            "Aerospace B",
+            "6",
+            "66",
+            "42",
+            "11"
           ]
         },
         {
@@ -490,5 +490,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-09T18:35:03.780Z"
+  "lastUpdated": "2026-12-10T20:26:16.977Z"
 }
