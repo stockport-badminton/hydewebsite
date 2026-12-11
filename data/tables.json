@@ -293,6 +293,16 @@
         {
           "isHyde": false,
           "values": [
+            "College Green A",
+            "9",
+            "101",
+            "61",
+            "11.2"
+          ]
+        },
+        {
+          "isHyde": false,
+          "values": [
             "Manchester Edgeley A",
             "7",
             "100",
@@ -313,20 +323,10 @@
         {
           "isHyde": false,
           "values": [
-            "College Green A",
-            "8",
-            "93",
-            "51",
-            "11.6"
-          ]
-        },
-        {
-          "isHyde": false,
-          "values": [
             "Manchester Edgeley B",
-            "6",
+            "7",
+            "68",
             "58",
-            "50",
             "9.7"
           ]
         },
@@ -490,5 +490,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-10T20:26:16.977Z"
+  "lastUpdated": "2026-12-11T21:35:35.373Z"
 }
