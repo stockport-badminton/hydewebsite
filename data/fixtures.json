@@ -855,20 +855,6 @@
       "result": ""
     },
     {
-      "id": "manchester-2026-12-17T19:00:00.000Z-Featherstorm-Hyde-1",
-      "league": "Manchester",
-      "date": "2026-12-17T19:00:00.000Z",
-      "season": "20262027",
-      "team": "Hyde 1",
-      "opposition": "Featherstorm",
-      "homeOrAway": "away",
-      "competition": "Div2",
-      "status": "outstanding",
-      "homeScore": null,
-      "awayScore": null,
-      "result": ""
-    },
-    {
       "id": "tameside-6028",
       "league": "Tameside",
       "date": "2027-01-03T00:00:00.000Z",
@@ -1255,6 +1241,20 @@
       "opposition": "Nomads 3",
       "homeOrAway": "away",
       "competition": "Div3",
+      "status": "outstanding",
+      "homeScore": null,
+      "awayScore": null,
+      "result": ""
+    },
+    {
+      "id": "manchester-2027-03-18T19:00:00.000Z-Featherstorm-Hyde-1",
+      "league": "Manchester",
+      "date": "2027-03-18T19:00:00.000Z",
+      "season": "20262027",
+      "team": "Hyde 1",
+      "opposition": "Featherstorm",
+      "homeOrAway": "away",
+      "competition": "Div2",
       "status": "outstanding",
       "homeScore": null,
       "awayScore": null,
