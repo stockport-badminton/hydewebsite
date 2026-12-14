@@ -293,21 +293,21 @@
         {
           "isHyde": false,
           "values": [
-            "College Green A",
-            "9",
-            "101",
-            "61",
-            "11.2"
+            "Manchester Edgeley A",
+            "8",
+            "114",
+            "30",
+            "14.3"
           ]
         },
         {
           "isHyde": false,
           "values": [
-            "Manchester Edgeley A",
-            "7",
-            "100",
-            "26",
-            "14.3"
+            "College Green A",
+            "9",
+            "101",
+            "61",
+            "11.2"
           ]
         },
         {
@@ -354,10 +354,10 @@
           "isHyde": false,
           "values": [
             "Syddal Park A",
-            "6",
-            "34",
-            "74",
-            "5.7"
+            "7",
+            "38",
+            "88",
+            "5.4"
           ]
         },
         {
@@ -490,5 +490,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-13T19:38:08.692Z"
+  "lastUpdated": "2026-12-14T21:51:32.674Z"
 }
