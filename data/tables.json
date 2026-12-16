@@ -410,6 +410,16 @@
         {
           "isHyde": false,
           "values": [
+            "College Green B",
+            "7",
+            "84",
+            "42",
+            "12"
+          ]
+        },
+        {
+          "isHyde": false,
+          "values": [
             "Mellor A",
             "8",
             "80",
@@ -440,41 +450,31 @@
         {
           "isHyde": false,
           "values": [
-            "College Green B",
-            "6",
-            "70",
-            "38",
-            "11.7"
-          ]
-        },
-        {
-          "isHyde": false,
-          "values": [
             "Aerospace B",
-            "6",
-            "66",
-            "42",
-            "11"
+            "7",
+            "70",
+            "56",
+            "10"
           ]
         },
         {
           "isHyde": true,
           "values": [
             "Hyde C",
-            "6",
-            "38",
-            "70",
-            "6.3"
+            "7",
+            "50",
+            "76",
+            "7.1"
           ]
         },
         {
           "isHyde": false,
           "values": [
             "Disley A",
-            "8",
-            "36",
-            "108",
-            "4.5"
+            "9",
+            "42",
+            "120",
+            "4.7"
           ]
         },
         {
@@ -490,5 +490,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-14T21:51:32.674Z"
+  "lastUpdated": "2026-12-16T00:50:48.338Z"
 }
