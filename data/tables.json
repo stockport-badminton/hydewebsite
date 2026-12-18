@@ -410,31 +410,31 @@
         {
           "isHyde": false,
           "values": [
-            "College Green B",
-            "7",
-            "84",
-            "42",
-            "12"
+            "Medlock A",
+            "8",
+            "90",
+            "54",
+            "11.3"
           ]
         },
         {
           "isHyde": false,
           "values": [
             "Mellor A",
-            "8",
-            "80",
-            "64",
-            "10"
+            "9",
+            "85",
+            "77",
+            "9.4"
           ]
         },
         {
           "isHyde": false,
           "values": [
-            "Medlock A",
+            "College Green B",
             "7",
-            "77",
-            "49",
-            "11"
+            "84",
+            "42",
+            "12"
           ]
         },
         {
@@ -490,5 +490,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-17T11:20:55.699Z"
+  "lastUpdated": "2026-12-18T10:53:04.391Z"
 }
